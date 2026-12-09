@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Lab Prime Potengi Dashboard",
+  "description": "Painel de pesquisa de mercado e inteligência competitiva para a Lab Prime Potengi em Natal, RN",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
